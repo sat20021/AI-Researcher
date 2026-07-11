@@ -1,0 +1,16 @@
+langgraph
+langchain
+langchain-core
+langchain-google-genai
+pydantic
+pytest
+pandas
+tabulate
+
+fastapi
+uvicorn
+
+langchain-core
+langchain-openai
+langchain-groq
+tabulate
